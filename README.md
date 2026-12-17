@@ -3,7 +3,7 @@
 A small Python script that counts upward in a Discord channel. It sends `1`, `2`, `3`, … one message at a time, and after each message it adds a reaction, switching between the emojis you list.
 
 > [!CAUTION]
-> **Never share your token.** Anyone who has it can fully control your account. Do not commit it to Git.
+> **Never share your token.** Anyone who has it can fully control your account. 
 
 ## Features
 
