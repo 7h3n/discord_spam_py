@@ -12,19 +12,19 @@ A small Python script that counts upward in a Discord channel. It sends `1`, `2`
 
 ## Installation
 
-1. Install Python:
+1. Install Python (Powershell)
 
    ```powershell
    winget install 9NQ7512CXL7T
    ```
 
-2. Close and reopen the terminal, then install `requests`:
+2. Open a new terminal, then install `requests`:
 
    ```powershell
    python -m pip install requests
    ```
 
-3. Download the script:
+3. Download the script
 
    ```powershell
    curl.exe -O https://raw.githubusercontent.com/7h3n/discord_spam_py/main/discord_spam.py
@@ -40,7 +40,7 @@ Open `discord_spam.py` and edit the `SETTINGS` block at the top:
 |---|---|
 | `USER_TOKEN` | Your Discord account token |
 | `CHANNEL_ID` | ID of the channel to count in |
-| `START` | Number used when you just press Enter at the prompt |
+| `START` | Number to start |
 | `END` | Last number to send |
 | `DELAY` | Minimum wait between two messages, in seconds |
 | `REACT_DELAY` | Wait between sending a message and reacting to it, in seconds |
