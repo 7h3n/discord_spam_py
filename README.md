@@ -24,13 +24,7 @@ It sends `1`, `2`, `3`, … one message at a time, then adds a reaction, switchi
    python -m pip install requests
    ```
 
-3. Download the script
-
-   ```powershell
-   curl.exe -O https://raw.githubusercontent.com/7h3n/discord_spam_py/main/discord_spam.py
-   ```
-
-   Or open `discord_spam.py` on GitHub and click **Download raw file**
+3. **[Download discord_spam.py](https://github.com/7h3n/discord_spam_py/releases/latest/download/discord_spam.py)**
 
 ## Setup
 
