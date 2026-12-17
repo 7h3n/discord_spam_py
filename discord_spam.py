@@ -5,7 +5,7 @@ import requests
 
 # ===================== SETTINGS =====================
 USER_TOKEN = ""
-CHANNEL_ID = "1571844158602084352"
+CHANNEL_ID = ""
 
 START = 1          # default start number when you just press Enter
 END = 1_000_000    # last number to send
@@ -17,7 +17,7 @@ REACT_DELAY = 1.5  # pause between sending a message and reacting to it (seconds
 # Custom emojis must be written as "emoji_name:emoji_id".
 EMOJIS = [
     "❤️",                              # :heart:
-    "heh_anime:1509167675589529600",  # :heh_anime:
+    ":sob:",  # :sob:
 ]
 # ====================================================
 
