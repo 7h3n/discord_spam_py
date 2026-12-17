@@ -1,6 +1,6 @@
 # Discord Counting Script
 
-A small Python script that counts upward in a Discord channel. It sends `1`, `2`, `3`, … one message at a time, and after each message it adds a reaction, switching between the emojis you list
+It sends `1`, `2`, `3`, … one message at a time, then adds a reaction, switching between 2 emojis 
 
 > [!CAUTION]
 > **Never share your token.** Anyone who has it can fully control your account 
