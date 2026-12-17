@@ -10,7 +10,7 @@ CHANNEL_ID = ""
 START = 1          # default start number when you just press Enter
 END = 1_000_000    # last number to send
 
-DELAY = 5.0        # minimum pause between two messages (seconds)
+DELAY = 2.0        # minimum pause between two messages (seconds)
 REACT_DELAY = 1.5  # pause between sending a message and reacting to it (seconds)
 
 # Reactions alternate between these emojis.
