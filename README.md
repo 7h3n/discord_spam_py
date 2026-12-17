@@ -1,9 +1,9 @@
 # Discord Counting Script
 
-A small Python script that counts upward in a Discord channel. It sends `1`, `2`, `3`, … one message at a time, and after each message it adds a reaction, switching between the emojis you list.
+A small Python script that counts upward in a Discord channel. It sends `1`, `2`, `3`, … one message at a time, and after each message it adds a reaction, switching between the emojis you list
 
 > [!CAUTION]
-> **Never share your token.** Anyone who has it can fully control your account. 
+> **Never share your token.** Anyone who has it can fully control your account 
 
 ## Features
 
@@ -18,7 +18,7 @@ A small Python script that counts upward in a Discord channel. It sends `1`, `2`
    winget install 9NQ7512CXL7T
    ```
 
-2. Open a new terminal, then install `requests`:
+2. Open a new terminal, then install `requests`
 
    ```powershell
    python -m pip install requests
@@ -30,11 +30,11 @@ A small Python script that counts upward in a Discord channel. It sends `1`, `2`
    curl.exe -O https://raw.githubusercontent.com/7h3n/discord_spam_py/main/discord_spam.py
    ```
 
-   Or open `discord_spam.py` on GitHub and click **Download raw file**.
+   Or open `discord_spam.py` on GitHub and click **Download raw file**
 
 ## Setup
 
-Open `discord_spam.py` and edit the `SETTINGS` block at the top:
+Open `discord_spam.py` and edit the `SETTINGS` block at the top
 
 | Setting | What it does |
 |---|---|
@@ -48,44 +48,42 @@ Open `discord_spam.py` and edit the `SETTINGS` block at the top:
 
 ### Turn on Developer Mode
 
-Go to **Settings → Developer Mode** and toggle it on.
+Go to **Settings → Developer Mode** and toggle it on
 
 ### Get the channel ID
 
-Right-click the channel → **Copy Channel ID**.
+Right-click the channel → **Copy Channel ID**
 
 ### Get a custom emoji ID
 
-1. Send the emoji in any channel.
-2. Right-click the message → **Message Details**.
-3. Click **Copy Emoji ID**.
+1. Send the emoji in any channel
+2. Right-click the message → **Message Details**
+3. Click **Copy Emoji ID**
 
-Then write it in `EMOJIS` as `"emoji_name:emoji_id"`, for example `"heh_anime:1509167675589529600"`.
+Then write it in `EMOJIS` as `"emoji_name:emoji_id"`, for example `"heh_anime:1509167675589529600"`
 
 ### Get your token
 
-1. Open [discord.com/app](https://discord.com/app) in a browser and log in.
-2. Press `F12` to open Developer Tools and go to the **Network** tab.
-3. Type `api` in the filter box, then click any channel so new requests show up.
-4. Click one of the requests (for example `messages`), open **Headers**, and scroll to **Request Headers**.
-5. Copy the value of `authorization`. That is your token.
+1. Open Discord in a browser
+2. Press `F12` to open Developer Tools and go to the **Network** tab
+3. Type `api` in the filter box, then click any channel so new requests show up
+4. Click one of the requests (for example `messages`), open **Headers**, and scroll to **Request Headers**
+5. Copy the value of `authorization`. That is your token
 
-Your token changes when you change your password, so you will need to get it again after that.
+Your token changes when you change your password, so you will need to get it again after that
 
 ## Usage
 
-Run the script from the folder where you downloaded it:
+Run the script from the folder where you downloaded it (Or double click the file)
 
 ```powershell
 python discord_spam.py
 ```
 
-The script asks where to start:
-
 ```
 Start from which number? (Enter = 1):
 ```
 
-Press Enter to use `START`, or type a number to start from it.
+Press Enter to use `START`, or type a number to start from it
 
-To stop the script, close the terminal window.
+To stop the script, close the terminal window
