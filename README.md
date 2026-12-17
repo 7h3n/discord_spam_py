@@ -57,33 +57,4 @@ Right-click the channel → **Copy Channel ID**
 ### Get a custom emoji ID
 
 1. Send the emoji in any channel
-2. Right-click the message → **Message Details**
-3. Click **Copy Emoji ID**
-
-Then write it in `EMOJIS` as `"emoji_name:emoji_id"`, for example `"heh_anime:1509167675589529600"`
-
-### Get your token
-
-1. Open Discord in a browser
-2. Press `F12` to open Developer Tools and go to the **Network** tab
-3. Type `api` in the filter box, then click any channel so new requests show up
-4. Click one of the requests (for example `messages`), open **Headers**, and scroll to **Request Headers**
-5. Copy the value of `authorization`. That is your token
-
-Your token changes when you change your password, so you will need to get it again after that
-
-## Usage
-
-Run the script from the folder where you downloaded it (Or double click the file)
-
-```powershell
-python discord_spam.py
-```
-
-```
-Start from which number? (Enter = 1):
-```
-
-Press Enter to use `START`, or type a number to start from it
-
-To stop the script, close the terminal window
+2. Right-click the message →
