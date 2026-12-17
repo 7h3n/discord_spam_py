@@ -17,7 +17,7 @@ REACT_DELAY = 1.5  # pause between sending a message and reacting to it (seconds
 # Custom emojis must be written as "emoji_name:emoji_id".
 EMOJIS = [
     "❤️",                              # :heart:
-    ":sob:",  # :sob:
+    "😭",  # :sob:
 ]
 # ====================================================
 
